@@ -15,6 +15,7 @@
 | `ADMIN` | `192.168.10.1` | `192.168.30.10` | `192.168.10.21` | `255.255.255.0` | 235 |
 | `VENTAS` | `192.168.20.1` | `192.168.30.10` | `192.168.20.21` | `255.255.255.0` | 235 |
 | `SERVICIOS` | `192.168.30.1` | `192.168.30.10` | `192.168.30.21` | `255.255.255.0` | 235 |
+| `RRHH`   | `192.168.40.1`  |  `192.168.30.10` | `192.168.40.21` | `255.255.255.0` | 235 |
 
 > **Nota:** Se ha ajustado el `serverPool` por defecto (`192.168.30.21`, gateway `192.168.30.1` y DNS `192.168.30.10`) para evitar que los clientes de la VLAN 30 reciban concesiones con gateway `0.0.0.0`.
 
@@ -29,3 +30,4 @@ En `Vlan30` no es necesario porque el servidor DHCP pertenece a esa misma subred
 - **PC-Admin:** `192.168.10.21` / GW `192.168.10.1`
 - **PC-Ventas:** `192.168.20.21` / GW `192.168.20.1`
 - **PC-SRV:** `192.168.30.21` / GW `192.168.30.1`
+- **PC-RRHH:** `192.168.40.21` / GW `192.168.40.1`
