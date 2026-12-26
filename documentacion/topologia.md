@@ -1,0 +1,1 @@
+**Estado de la red:** Red operativa con OSPF, DHCP y DNS (Main).
