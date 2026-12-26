@@ -1,4 +1,4 @@
-vversion 12.2(37)SE1
+version 12.2(37)SE1
 no service timestamps log datetime msec
 no service timestamps debug datetime msec
 no service password-encryption
@@ -91,6 +91,10 @@ interface FastEthernet0/24
  switchport mode trunk
 !
 interface GigabitEthernet0/1
+ no switchport
+ ip address 10.0.0.1 255.255.255.252
+ duplex auto
+ speed auto
 !
 interface GigabitEthernet0/2
 !
@@ -109,6 +113,16 @@ interface Vlan20
 interface Vlan30
  mac-address 00e0.f764.e903
  ip address 192.168.30.1 255.255.255.0
+!
+router ospf 1
+ router-id 1.1.1.1
+ log-adjacency-changes
+ passive-interface default
+ no passive-interface GigabitEthernet0/1
+ network 10.0.0.0 0.0.0.3 area 0
+ network 192.168.10.0 0.0.0.255 area 0
+ network 192.168.20.0 0.0.0.255 area 0
+ network 192.168.30.0 0.0.0.255 area 0
 !
 ip classless
 !
