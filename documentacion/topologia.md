@@ -1,1 +1,1 @@
-**Estado de la red:** Red operativa con OSPF, DHCP y DNS (Main).
+**Estado de la red:** Red operativa con OSPF, DHCP y DNS. Fase 6 (incidencia VLAN 20).
