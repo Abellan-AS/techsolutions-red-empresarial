@@ -1,3 +1,4 @@
+
 version 12.2(37)SE1
 no service timestamps log datetime msec
 no service timestamps debug datetime msec
@@ -118,11 +119,17 @@ interface Vlan30
  mac-address 00e0.f764.e903
  ip address 192.168.30.1 255.255.255.0
 !
+interface Vlan40
+ mac-address 00e0.f764.e904
+ ip address 192.168.40.1 255.255.255.0
+ ip helper-address 192.168.30.20
+!
 router ospf 1
  router-id 1.1.1.1
  log-adjacency-changes
  passive-interface default
  no passive-interface GigabitEthernet0/1
+ no passive-interface Vlan40
  network 10.0.0.0 0.0.0.3 area 0
  network 192.168.10.0 0.0.0.255 area 0
  network 192.168.20.0 0.0.0.255 area 0
